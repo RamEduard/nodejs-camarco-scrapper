@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.DS_Store
+.git
+.gemini
+brain
+*.test.js.output
+diagnostic.js
+debug_*.js

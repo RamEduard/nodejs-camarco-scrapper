@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.DS_Store
+.git
+.gemini
+brain
+task.md
+implementation_plan.md
+walkthrough.md

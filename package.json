@@ -1,0 +1,17 @@
+{
+  "name": "camarco-scrapper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scrapper for CAMARCO Index CAC",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/domain/parser.test.js"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
